@@ -33,31 +33,31 @@ and keep data on the user's device.
 
 ## Mobile applications
 
-| Product | Description | Technology |
-| :--- | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/clearsub.png" width="36" height="36" alt=""> [ClearSub](https://morozhenko.com/cs/gh) | Subscription management, recurring expenses and renewal reminders | Flutter, Dart, SQLite |
-| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/handylog.png" width="36" height="36" alt=""> [HandyLog](https://morozhenko.com/h/gh) | Offline-first CRM for field professionals | Flutter, Dart, SQLite |
-| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/retelingo.png" width="36" height="36" alt=""> [Retelingo](https://morozhenko.com/rt/gh) | Vocabulary learning, pronunciation and spaced repetition | Flutter, Dart, FSRS |
-| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/appstreak.png" width="36" height="36" alt=""> [AppStreak](https://morozhenko.com/as/gh) | App-launch tracking and testing routines | Kotlin, Jetpack Compose, Room |
-| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/cyclewhisper.png" width="36" height="36" alt=""> [Cycle Whisper](https://morozhenko.com/cw/gh) | Private cycle tracking and personal journal | Flutter, Dart, SQLite |
-| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/todolistoffline.png" width="36" height="36" alt=""> [To-Do List Offline](https://morozhenko.com/td/gh) | Task planning, recurring tasks and reminders | Flutter, Dart, SQLite |
+| Icon | Product | Description | Technology |
+| :---: | :--- | :--- | :--- |
+| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/clearsub.png" width="36" height="36" alt=""> | [ClearSub](https://morozhenko.com/cs/gh) | Subscription management, recurring expenses and renewal reminders | Flutter, Dart, SQLite |
+| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/handylog.png" width="36" height="36" alt=""> | [HandyLog](https://morozhenko.com/h/gh) | Offline-first CRM for field professionals | Flutter, Dart, SQLite |
+| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/retelingo.png" width="36" height="36" alt=""> | [Retelingo](https://morozhenko.com/rt/gh) | Vocabulary learning, pronunciation and spaced repetition | Flutter, Dart, FSRS |
+| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/appstreak.png" width="36" height="36" alt=""> | [AppStreak](https://morozhenko.com/as/gh) | App-launch tracking and testing routines | Kotlin, Jetpack Compose, Room |
+| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/cyclewhisper.png" width="36" height="36" alt=""> | [Cycle Whisper](https://morozhenko.com/cw/gh) | Private cycle tracking and personal journal | Flutter, Dart, SQLite |
+| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/todolistoffline.png" width="36" height="36" alt=""> | [To-Do List Offline](https://morozhenko.com/td/gh) | Task planning, recurring tasks and reminders | Flutter, Dart, SQLite |
 
 ## Desktop and developer tools
 
-| Product | Description | Technology |
-| :--- | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/picturix.png" width="36" height="36" alt=""> [Picturix](https://morozhenko.com/px/gh) | Local photo and video organization and duplicate detection | .NET, Avalonia, Native AOT |
-| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/arcvault.png" width="36" height="36" alt=""> [ArcVault](https://morozhenko.com/av/gh) | Local-first repository backup and offline recovery | C#, .NET, Avalonia |
-| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/repoticker.png" width="36" height="36" alt=""> [RepoTicker](https://morozhenko.com/rk/gh) | Git repository status and GitHub Actions monitoring | Rust, Tauri 2 |
-| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/cfvigil.png" width="36" height="36" alt=""> [CFVigil](https://morozhenko.com/cf/gh) | Read-only Cloudflare deployment monitoring | Rust, Tauri 2 |
-| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/rquickshare.png" width="36" height="36" alt=""> [rQuickShare](https://morozhenko.com/qs/gh) | Nearby file and message sharing for Linux | Rust, GTK4 |
+| Icon | Product | Description | Technology |
+| :---: | :--- | :--- | :--- |
+| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/picturix.png" width="36" height="36" alt=""> | [Picturix](https://morozhenko.com/px/gh) | Local photo and video organization and duplicate detection | .NET, Avalonia, Native AOT |
+| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/arcvault.png" width="36" height="36" alt=""> | [ArcVault](https://morozhenko.com/av/gh) | Local-first repository backup and offline recovery | C#, .NET, Avalonia |
+| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/repoticker.png" width="36" height="36" alt=""> | [RepoTicker](https://morozhenko.com/rk/gh) | Git repository status and GitHub Actions monitoring | Rust, Tauri 2 |
+| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/cfvigil.png" width="36" height="36" alt=""> | [CFVigil](https://morozhenko.com/cf/gh) | Read-only Cloudflare deployment monitoring | Rust, Tauri 2 |
+| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/rquickshare.png" width="36" height="36" alt=""> | [rQuickShare](https://morozhenko.com/qs/gh) | Nearby file and message sharing for Linux | Rust, GTK4 |
 
 ## Games
 
-| Game | Description | Technology |
-| :--- | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/bannermatch.png" width="36" height="36" alt=""> [BannerMatch](https://morozhenko.com/bm/gh) | Turn-based medieval tactical duels | Unity, C# |
-| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/chromabankshot.png" width="36" height="36" alt=""> [Chroma Bankshot](https://morozhenko.com/cb/gh) | Physics-based ricochet puzzles | React, TypeScript, Capacitor |
+| Icon | Game | Description | Technology |
+| :---: | :--- | :--- | :--- |
+| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/bannermatch.png" width="36" height="36" alt=""> | [BannerMatch](https://morozhenko.com/bm/gh) | Turn-based medieval tactical duels | Unity, C# |
+| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/chromabankshot.png" width="36" height="36" alt=""> | [Chroma Bankshot](https://morozhenko.com/cb/gh) | Physics-based ricochet puzzles | React, TypeScript, Capacitor |
 
 ## Open-source and engineering projects
 
