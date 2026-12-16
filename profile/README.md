@@ -1,0 +1,104 @@
+<p align="center">
+  <a href="https://morozhenko.com/">
+    <img src="https://morozhenko.com/apple-touch-icon.png" width="128" alt="morozhenko">
+  </a>
+</p>
+
+<h1 align="center">morozhenko</h1>
+
+<p align="center">
+  <strong>Independent software development</strong>
+</p>
+
+<p align="center">
+  Apps · Desktop tools · Games · Portugal
+</p>
+
+<p align="center">
+  <a href="https://morozhenko.com/s/gh">Website & Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/stanislav-moseyko/">LinkedIn</a> ·
+  <a href="https://x.com/morozhen_ko">X / Twitter</a> ·
+  <a href="mailto:admin@morozhenko.com">Contact</a>
+</p>
+
+## About
+
+morozhenko is an independent developer brand based in Portugal, building
+mobile applications, desktop tools and games.
+
+The portfolio combines software development with quality engineering.
+The focus is on practical software, reliable behavior, data integrity
+and privacy-aware design. Where it makes sense, products work offline
+and keep data on the user's device.
+
+## Mobile applications
+
+| Product | Description | Technology |
+| :--- | :--- | :--- |
+| [ClearSub](https://morozhenko.com/cs/gh) | Subscription management, recurring expenses and renewal reminders | Flutter, Dart, SQLite |
+| [HandyLog](https://morozhenko.com/h/gh) | Offline-first CRM for field professionals | Flutter, Dart, SQLite |
+| [Retelingo](https://morozhenko.com/rt/gh) | Vocabulary learning, pronunciation and spaced repetition | Flutter, Dart, FSRS |
+| [AppStreak](https://morozhenko.com/as/gh) | App-launch tracking and testing routines | Kotlin, Jetpack Compose, Room |
+| [Cycle Whisper](https://morozhenko.com/cw/gh) | Private cycle tracking and personal journal | Flutter, Dart, SQLite |
+| [To-Do List Offline](https://morozhenko.com/td/gh) | Task planning, recurring tasks and reminders | Flutter, Dart, SQLite |
+
+## Desktop and developer tools
+
+| Product | Description | Technology |
+| :--- | :--- | :--- |
+| [Picturix](https://morozhenko.com/px/gh) | Local photo and video organization and duplicate detection | .NET, Avalonia, Native AOT |
+| [ArcVault](https://morozhenko.com/av/gh) | Local-first repository backup and offline recovery | C#, .NET, Avalonia |
+| [RepoTicker](https://morozhenko.com/rk/gh) | Git repository status and GitHub Actions monitoring | Rust, Tauri 2 |
+| [CFVigil](https://morozhenko.com/cf/gh) | Read-only Cloudflare deployment monitoring | Rust, Tauri 2 |
+| [rQuickShare](https://morozhenko.com/qs/gh) | Nearby file and message sharing for Linux | Rust, GTK4 |
+
+## Games
+
+| Game | Description | Technology |
+| :--- | :--- | :--- |
+| [BannerMatch](https://morozhenko.com/bm/gh) | Turn-based medieval tactical duels | Unity, C# |
+| [Chroma Bankshot](https://morozhenko.com/cb/gh) | Physics-based ricochet puzzles | React, TypeScript, Capacitor |
+
+## Open-source and engineering projects
+
+| Repository | Purpose |
+| :--- | :--- |
+| [RepoTicker](https://github.com/morozhenko-apps/repoticker) | Git and CI monitoring |
+| [CFVigil](https://github.com/morozhenko-apps/cfvigil) | Cloudflare deployment visibility |
+| [rQuickShare](https://github.com/morozhenko-apps/rquickshare) | Linux Quick Share client |
+| [Socks Shopping Store](https://github.com/morozhenko-apps/SocksShoppingStore) | QA engineering, test automation, performance and security testing showcase |
+
+Some products have private source repositories. Public product pages,
+available downloads and demos can be found on the portfolio website.
+
+## Engineering principles
+
+- Local-first and offline-first where appropriate.
+- Privacy-aware defaults and no unnecessary mandatory accounts.
+- Focused workflows instead of unnecessary complexity.
+- Data integrity, maintainability and predictable behavior.
+- Risk-based testing and automated verification.
+- Reliability throughout the product lifecycle.
+
+## Technology
+
+| Area | Technologies |
+| :--- | :--- |
+| Mobile | Flutter, Dart, Kotlin, Jetpack Compose |
+| Desktop | C#, .NET, Avalonia, Rust, Tauri, GTK4 |
+| Web | TypeScript, React, Vite, Astro |
+| Games | Unity, C#, deterministic simulation |
+| Data | SQLite, PostgreSQL, Room, Drift |
+| Quality engineering | NUnit, Selenium, Postman, k6, Allure, OWASP ZAP |
+
+## Developer
+
+Founded and maintained by
+[Stanislav Moseyko](https://github.com/rudExtremo),
+QA Engineer and Indie Developer.
+
+<p align="center">
+  <a href="https://morozhenko.com/s/gh">
+    Explore the complete product portfolio
+  </a>
+</p>
