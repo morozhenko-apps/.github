@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 512 512"
+     width="512"
+     height="512">
+  <rect width="512" height="512" fill="#000000" />
+
+  <g transform="translate(256 256) scale(1.18) translate(-256 -236.5)">
+    <!-- Graph lines -->
+    <g stroke="#ffffff" stroke-width="16" fill="none"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 125 210 L 190 100" />
+      <path d="M 190 100 L 322 100" />
+      <path d="M 190 100 L 256 210" />
+      <path d="M 322 100 L 256 210" />
+      <path d="M 256 210 L 387 210" />
+    </g>
+
+    <!-- Узлы -->
+    <g fill="#ffffff">
+      <circle cx="125" cy="210" r="26" />
+      <circle cx="190" cy="100" r="26" />
+      <circle cx="322" cy="100" r="26" />
+      <circle cx="387" cy="210" r="26" />
+    </g>
+
+    <!-- Контейнер (корзина с углами и высотой, идентичными верхней части) -->
+    <path d="M 74 238
+             C 72 233, 78 232, 83 237
+             C 88 242, 89 249, 96 253
+             C 101 256, 107 257, 114 257
+             H 398
+             C 405 257, 411 256, 416 253
+             C 423 249, 424 242, 429 237
+             C 434 232, 440 233, 438 238
+             L 385 389
+             C 383 395, 379 399, 371 399
+             H 141
+             C 133 399, 129 395, 127 389
+             Z"
+          fill="#ffffff" />
+    </g>
+  </svg>
