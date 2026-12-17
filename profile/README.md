@@ -18,7 +18,7 @@
   <a href="https://morozhenko.com/s/gh">Website & Portfolio</a> ·
   <a href="https://www.linkedin.com/in/stanislav-moseyko/">LinkedIn</a> ·
   <a href="https://x.com/morozhen_ko">X / Twitter</a> ·
-  <a href="mailto:admin@morozhenko.com">Contact</a>
+  <a href="mailto:contact@morozhenko.com">Contact</a>
 </p>
 
 ## About
