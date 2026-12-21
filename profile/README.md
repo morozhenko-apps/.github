@@ -50,7 +50,7 @@ and keep data on the user's device.
 | <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/arcvault.png" width="36" height="36" alt=""> | [ArcVault](https://morozhenko.com/av/gh) | Local-first repository backup and offline recovery | C#, .NET, Avalonia |
 | <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/repoticker.png" width="36" height="36" alt=""> | [RepoTicker](https://morozhenko.com/rk/gh) | Git repository status and GitHub Actions monitoring | Rust, Tauri 2 |
 | <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/cfvigil.png" width="36" height="36" alt=""> | [CFVigil](https://morozhenko.com/cf/gh) | Read-only Cloudflare deployment monitoring | Rust, Tauri 2 |
-| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/rquickshare.png" width="36" height="36" alt=""> | [rQuickShare](https://morozhenko.com/qs/gh) | Nearby file and message sharing for Linux | Rust, GTK4 |
+| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/rquickshare.png" width="36" height="36" alt=""> | [rQuickShare Native](https://morozhenko.com/qs/gh) | Nearby file and message sharing for Linux | Rust, GTK4 |
 
 ## Games
 
@@ -65,7 +65,7 @@ and keep data on the user's device.
 | :--- | :--- |
 | [RepoTicker](https://github.com/morozhenko-apps/repoticker) | Git and CI monitoring |
 | [CFVigil](https://github.com/morozhenko-apps/cfvigil) | Cloudflare deployment visibility |
-| [rQuickShare](https://github.com/morozhenko-apps/rquickshare) | Linux Quick Share client |
+| [rQuickShare Native](https://github.com/morozhenko-apps/rquickshare) | Linux Quick Share client |
 | [Socks Shopping Store](https://github.com/morozhenko-apps/SocksShoppingStore) | QA engineering, test automation, performance and security testing showcase |
 
 Some products have private source repositories. Public product pages,
