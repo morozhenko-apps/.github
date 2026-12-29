@@ -66,6 +66,7 @@ and keep data on the user's device.
 | [RepoTicker](https://github.com/morozhenko-apps/repoticker) | Git and CI monitoring |
 | [CFVigil](https://github.com/morozhenko-apps/cfvigil) | Cloudflare deployment visibility |
 | [rQuickShare Native](https://github.com/morozhenko-apps/rquickshare) | Linux Quick Share client |
+| <img src="assets/epops.png" width="36" height="36" alt=""> [Epops](https://github.com/morozhenko-apps/Epops) | Self-hosted private Telegram bridge for ChatGPT Dot |
 | [Socks Shopping Store](https://github.com/morozhenko-apps/SocksShoppingStore) | QA engineering, test automation, performance and security testing showcase |
 
 Some products have private source repositories. Public product pages,
