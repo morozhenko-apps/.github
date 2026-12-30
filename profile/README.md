@@ -67,6 +67,7 @@ and keep data on the user's device.
 | <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/cfvigil.png" width="36" height="36" alt=""> | [CFVigil](https://github.com/morozhenko-apps/cfvigil) | Cloudflare deployment visibility | Rust, Tauri 2 |
 | <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/rquickshare.png" width="36" height="36" alt=""> | [rQuickShare Native](https://github.com/morozhenko-apps/rquickshare) | Linux Quick Share client | Rust, GTK4 |
 | <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/epops.png" width="36" height="36" alt=""> | [Epops](https://github.com/morozhenko-apps/Epops) | Self-hosted private Telegram bridge for ChatGPT Dot | TypeScript, Cloudflare Workers, D1, MCP Events |
+| <img src="https://raw.githubusercontent.com/morozhenko-apps/TeyvatMCP/main/assets/teyvat-mcp.svg" width="36" height="36" alt=""> | [TeyvatMCP](https://github.com/morozhenko-apps/TeyvatMCP) | Connect your Genshin Impact account to ChatGPT for character, build and exploration advice | TypeScript, Cloudflare Workers, MCP |
 |  | [Socks Shopping Store](https://github.com/morozhenko-apps/SocksShoppingStore) | QA engineering, test automation, performance and security testing showcase | C#, ASP.NET Core, NUnit, Selenium, k6, OWASP ZAP |
 
 Some products have private source repositories. Public product pages,
