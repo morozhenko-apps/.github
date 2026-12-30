@@ -50,7 +50,7 @@ and keep data on the user's device.
 | <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/arcvault.png" width="36" height="36" alt=""> | [ArcVault](https://morozhenko.com/av/gh) | Local-first repository backup and offline recovery | C#, .NET, Avalonia |
 | <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/repoticker.png" width="36" height="36" alt=""> | [RepoTicker](https://morozhenko.com/rk/gh) | Monitor Git repositories, GitHub Actions and self-hosted runners from your desktop tray | Rust, Tauri 2 |
 | <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/cfvigil.png" width="36" height="36" alt=""> | [CFVigil](https://morozhenko.com/cf/gh) | Track Cloudflare Workers and Pages deployments, failures and incident signals | Rust, Tauri 2 |
-| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/rquickshare.png" width="36" height="36" alt=""> | [rQuickShare Native](https://morozhenko.com/qs/gh) | Share files, photos and text between Linux and Android using Quick Share | Rust, GTK4 |
+| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/rquickshare.png" width="36" height="36" alt=""> | [rQuickShare Native](https://morozhenko.com/qs/gh) | Share files, photos and text with nearby devices using Quick Share | Rust, GTK4 |
 
 ## Games
 
@@ -65,10 +65,10 @@ and keep data on the user's device.
 | :---: | :--- | :--- | :--- |
 | <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/repoticker.png" width="36" height="36" alt=""> | [RepoTicker](https://github.com/morozhenko-apps/repoticker) | Monitor Git repositories, GitHub Actions and self-hosted runners from your desktop tray | Rust, Tauri 2, Git |
 | <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/cfvigil.png" width="36" height="36" alt=""> | [CFVigil](https://github.com/morozhenko-apps/cfvigil) | Track Cloudflare Workers and Pages deployments, failures and incident signals | Rust, Tauri 2 |
-| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/rquickshare.png" width="36" height="36" alt=""> | [rQuickShare Native](https://github.com/morozhenko-apps/rquickshare) | Share files, photos and text between Linux and Android using Quick Share | Rust, GTK4 |
+| <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/rquickshare.png" width="36" height="36" alt=""> | [rQuickShare Native](https://github.com/morozhenko-apps/rquickshare) | Share files, photos and text with nearby devices using Quick Share | Rust, GTK4 |
 | <img src="https://raw.githubusercontent.com/morozhenko-apps/.github/main/profile/assets/epops.png" width="36" height="36" alt=""> | [Epops](https://github.com/morozhenko-apps/Epops) | Talk to your ChatGPT Dot through Telegram, share photos and receive notifications | TypeScript, Cloudflare Workers, D1, MCP Events |
 | <img src="https://raw.githubusercontent.com/morozhenko-apps/TeyvatMCP/main/assets/teyvat-mcp.svg" width="36" height="36" alt=""> | [TeyvatMCP](https://github.com/morozhenko-apps/TeyvatMCP) | Explore your Genshin Impact characters, builds, teams and progress with ChatGPT | TypeScript, Cloudflare Workers, MCP |
-|  | [NativePair](https://github.com/morozhenko-apps/NativePair) | Native Bluetooth phone integration for Linux, Android and iPhone (pre-alpha) | Rust, BlueZ, D-Bus |
+|  | [NativePair](https://github.com/morozhenko-apps/NativePair) | Connect phones to your computer using native Bluetooth capabilities (pre-alpha) | Rust, BlueZ, D-Bus |
 |  | [Socks Shopping Store](https://github.com/morozhenko-apps/SocksShoppingStore) | QA portfolio: automated UI, API, performance and security testing | C#, ASP.NET Core, NUnit, Selenium, k6, OWASP ZAP |
 
 Some products have private source repositories. Public product pages,
